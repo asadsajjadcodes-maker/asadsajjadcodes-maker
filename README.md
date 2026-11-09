@@ -9,6 +9,7 @@ I build reliable Python automation tools and responsive **PySide6 (Qt)** desktop
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![PySide6](https://img.shields.io/badge/PySide6-Qt_for_Python-41CD52?style=for-the-badge&logo=qt&logoColor=white)](https://doc.qt.io/qtforpython/)
 [![NumPy](https://img.shields.io/badge/NumPy-Scientific_Computing-013243?style=for-the-badge&logo=numpy&logoColor=white)](https://numpy.org/)
+[![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-Machine_Learning-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)](https://scikit-learn.org/)
 [![Git](https://img.shields.io/badge/Git-%26_GitHub_Actions-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
 
 </div>
@@ -22,7 +23,7 @@ I engineer modular Python utilities, command-line pipelines, and desktop GUI app
 - 🐍 **Core Stack:** Python, PySide6 (Qt), `pathlib`, `csv`, `json`, `argparse`, `logging`, `NumPy`
 - 🖥️ **Desktop GUI Engineering:** Non-blocking `QThread` background workers, custom Qt Stylesheets (QSS), and live `Signal(str)` log consoles
 - ⚙️ **Workflow Automation:** Recursive directory auditing, bulk file renaming & sanitization, media asset organization, and high-volume JSON/CSV batch pipelines
-- 🧠 **Machine Learning & Data:** Vectorized numerical computing with NumPy, regression modeling from first principles, feature scaling, leak-free train/test workflows, and evaluation metrics
+- 🧠 **Machine Learning & Data:** Vectorized numerical computing with NumPy, regression modeling from first principles, feature engineering & scaling, leak-free Scikit-Learn pipelines (`ColumnTransformer`, `OneHotEncoder`, `SimpleImputer`), polynomial modeling, and bias-variance diagnostics with Matplotlib
 
 ---
 
@@ -59,11 +60,13 @@ I engineer modular Python utilities, command-line pipelines, and desktop GUI app
 ---
 
 ### 4. [Machine Learning → Deep Learning → AI Engineering Lab](https://github.com/asadsajjadcodes-maker/ml-local-ai-automation-lab)
-**Code-First Machine Learning & Numerical Computing Implementations**
+**Code-First Machine Learning, Numerical Computing & Pipeline Implementations (Days 1–27+)**
 - Implements univariate and multivariate linear regression, analytical gradient descent, and vectorized forward/backward passes from scratch in **Python** and **NumPy** (Days 1–17).
-- Covers **Min-Max feature and target scaling**, leak-free train/validation/test split pipelines, overfitting vs. underfitting diagnostics, validation-based model selection, and regression evaluation metrics (**MAE, MSE, and RMSE** implemented from scratch in NumPy on Day 16 and evaluated with **`scikit-learn`'s `sklearn.metrics`** on Day 18).
+- Covers **feature scaling**, data leakage prevention, train/val/test splits, regression evaluation metrics (**MAE, MSE, RMSE**), and residual analysis with **Matplotlib** diagnostics.
+- Builds modular **Scikit-Learn preprocessing pipelines** with `ColumnTransformer`, `SimpleImputer`, and `OneHotEncoder` (Days 20–23).
+- Explores non-linear modeling with **Polynomial Features** and benchmarks **model complexity vs. bias-variance trade-offs** ($d \in [1, 20]$) with underfitting/overfitting visualization curves (Days 26–27).
 
-**Tech:** `Python` · `NumPy` · `Scikit-Learn` · `Machine Learning`
+**Tech:** `Python` · `NumPy` · `Scikit-Learn` · `Matplotlib` · `Machine Learning`
 
 ---
 
@@ -84,7 +87,7 @@ A lightweight command-line task management utility with persistent file storage 
 | **File & OS Automation** | `pathlib`, Recursive Directory Traversal (`rglob`), Batch Renaming, Media Classification |
 | **Data & Serialization** | CSV Report Generation (`csv.DictWriter`), Defensive JSON Parsing (`json.load`/`dump`), Log Parsing |
 | **CLI & Diagnostics** | `argparse` CLI Tools, `--dry-run` Simulation Workflows, Multi-Handler `logging` (GUI/File/Console) |
-| **Machine Learning** | NumPy Vectorization, Linear Regression, Gradient Descent, Min-Max Feature Scaling, `scikit-learn` Metrics (`MAE`, `MSE`, `RMSE`) |
+| **Machine Learning** | NumPy Vectorization, Linear & Polynomial Regression, Gradient Descent, Feature Engineering & Scaling, Scikit-Learn Preprocessing Pipelines (`ColumnTransformer`, `OneHotEncoder`, `SimpleImputer`), Bias-Variance Diagnostics, Matplotlib |
 | **DevOps & Tooling** | Git, GitHub Actions CI/CD, PyInstaller Executable Packaging, VS Code |
 
 ---
