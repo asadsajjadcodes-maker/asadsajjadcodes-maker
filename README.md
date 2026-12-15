@@ -32,7 +32,7 @@ I engineer modular Python utilities, command-line pipelines, and desktop GUI app
 ### 1. [CSV Manifest Generator](https://github.com/asadsajjadcodes-maker/csv_manifest_generator)
 **Responsive PySide6 Desktop File-System Auditing & CSV Inventory Tool**
 - Recursively audits directory trees using `pathlib` and extracts structured OS metadata (`Filename`, `Extension`, `Parent_Folder`, `Size_MB`, `Last_Modified`, `Full_Path`).
-- Executes scans inside a background `QThread` worker (`ScanWorker`) with real-time progress signals and mid-scan cancellation so the GUI never freezes.
+- Executes scans inside a background `QThread` worker (`ScanWorker`) with status signals and mid-scan cancellation so the GUI stays responsive.
 - Routes runtime diagnostics simultaneously to the PySide6 log panel, console, and `logs/app.log`, and exports clean reports via `csv.DictWriter`.
 
 **Tech:** `Python` · `PySide6` · `QThread & Signals` · `pathlib` · `csv` · `logging`
@@ -42,7 +42,7 @@ I engineer modular Python utilities, command-line pipelines, and desktop GUI app
 ### 2. [File Batch Renamer](https://github.com/asadsajjadcodes-maker/file_batch_renamer)
 **Safe Desktop Bulk File Renaming & Sanitization Utility with CI/CD Packaging**
 - Implements a strict **Scan → Plan → Validate → Preview → Execute** workflow for bulk file renaming with 3-digit zero-padded indexing (`<prefix>_001.ext`).
-- Includes regex filename sanitization (`cleaner.py`), dry-run GUI console previews, and pre-execution collision checks (`validator.py`) to prevent accidental overwrites.
+- Includes dry-run GUI console previews, pre-execution plan validation (`validator.py`), and a regex filename-sanitization helper (`cleaner.py`).
 - Packaged as a standalone Windows executable via an automated **GitHub Actions + PyInstaller** workflow.
 
 **Tech:** `Python` · `PySide6` · `pathlib` · `re` · `logging` · `GitHub Actions` · `PyInstaller`
@@ -60,11 +60,13 @@ I engineer modular Python utilities, command-line pipelines, and desktop GUI app
 ---
 
 ### 4. [Machine Learning → Deep Learning → AI Engineering Lab](https://github.com/asadsajjadcodes-maker/ml-local-ai-automation-lab)
-**Code-First Machine Learning, Numerical Computing & Pipeline Implementations (Days 1–27+)**
+**Code-First Machine Learning, Numerical Computing & Pipeline Implementations (Days 1–46)**
 - Implements univariate and multivariate linear regression, analytical gradient descent, and vectorized forward/backward passes from scratch in **Python** and **NumPy** (Days 1–17).
 - Covers **feature scaling**, data leakage prevention, train/val/test splits, regression evaluation metrics (**MAE, MSE, RMSE**), and residual analysis with **Matplotlib** diagnostics.
 - Builds modular **Scikit-Learn preprocessing pipelines** with `ColumnTransformer`, `SimpleImputer`, and `OneHotEncoder` (Days 20–23).
 - Explores non-linear modeling with **Polynomial Features** and benchmarks **model complexity vs. bias-variance trade-offs** ($d \in [1, 20]$) with underfitting/overfitting visualization curves (Days 26–27).
+- Covers regularization (**Ridge/Lasso**), **K-Fold cross-validation**, **GridSearchCV** tuning and an end-to-end house-price project (Days 28–31).
+- Moves into **classification** (decision trees, logistic regression from scratch, ROC/AUC, random forest, KNN, SVM, Naive Bayes), **clustering** (K-Means, hierarchical) and **PCA** (Days 32–46).
 
 **Tech:** `Python` · `NumPy` · `Scikit-Learn` · `Matplotlib` · `Machine Learning`
 
@@ -87,7 +89,7 @@ A lightweight command-line task management utility with persistent file storage 
 | **File & OS Automation** | `pathlib`, Recursive Directory Traversal (`rglob`), Batch Renaming, Media Classification |
 | **Data & Serialization** | CSV Report Generation (`csv.DictWriter`), Defensive JSON Parsing (`json.load`/`dump`), Log Parsing |
 | **CLI & Diagnostics** | `argparse` CLI Tools, `--dry-run` Simulation Workflows, Multi-Handler `logging` (GUI/File/Console) |
-| **Machine Learning** | NumPy Vectorization, Linear & Polynomial Regression, Gradient Descent, Feature Engineering & Scaling, Scikit-Learn Preprocessing Pipelines (`ColumnTransformer`, `OneHotEncoder`, `SimpleImputer`), Bias-Variance Diagnostics, Matplotlib |
+| **Machine Learning** | NumPy Vectorization, Linear & Polynomial Regression, Regularization, Classification (Logistic Regression, Trees, Random Forest, KNN, SVM, Naive Bayes), Clustering & PCA, Gradient Descent, Feature Engineering & Scaling, Scikit-Learn Preprocessing Pipelines (`ColumnTransformer`, `OneHotEncoder`, `SimpleImputer`), Bias-Variance Diagnostics, Matplotlib |
 | **DevOps & Tooling** | Git, GitHub Actions CI/CD, PyInstaller Executable Packaging, VS Code |
 
 ---
